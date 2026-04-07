@@ -20,7 +20,7 @@ public class PaymentService {
 
         try {
             cartItems = restTemplate.getForObject(cartUrl, List.class);
-        } catch (Exception e) {
+        } catch (Exception exception) {
             return "Cart Service not available!";
         }
 

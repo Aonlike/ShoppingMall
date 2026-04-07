@@ -8,17 +8,18 @@ import com.martin.shopify.repository.ProductRepository;
 @Service
 public class ProductService {
 
-    private final ProductRepository repo;
+    private final ProductRepository repository;
 
-    public ProductService(ProductRepository repo) {
-        this.repo = repo;
+    public ProductService(ProductRepository repository) {
+        this.repository = repository;
     }
 
     public Product save(Product product) {
-        return repo.save(product);
+
+        return repository.save(product);
     }
 
     public List<Product> getAll() {
-        return repo.findAll();
+        return repository.findAll();
     }
 }
